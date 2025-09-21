@@ -1,0 +1,4 @@
+ticker,qty,buy_price,buy_ccy,note,alert_up,alert_down,alert_day_pct
+PETR4.SA,100,36.20,BRL,Petrobras PN,40,,3
+VALE3.SA,50,64.00,BRL,Vale ON,,,4
+AAPL,10,175.00,USD,Apple Inc,210,160,2.5

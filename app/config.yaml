@@ -1,0 +1,13 @@
+base_currency: BRL
+timezone: America/Sao_Paulo
+benchmarks:
+  - ^BVSP
+  - ^GSPC
+max_lines_per_section: 12
+max_message_chars: 4000
+show_sections:
+  allocation: true
+  signals_52w: true
+  alerts: true
+  benchmarks: true
+  weekly: true
